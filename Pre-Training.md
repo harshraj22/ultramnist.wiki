@@ -19,6 +19,10 @@ https://github.com/harshraj22/ultramnist/blob/32b4d8e5f655454da82f59d2f7864c69b2
 
 <img width="989" alt="image" src="https://user-images.githubusercontent.com/46635452/163427464-80edac96-e755-45a3-9419-055841cee4ef.png">
 
-## Model Details
+## Model Settings
 
 Since there is a trade off in resizing the image (if image is resized too much, small digits will not be visible while if image size is left to be large, we will have to reduce batch size significantly as well as also have to compromise with very small models). Keeping this in mind, I started with using MobileNet-v3 Small as the base model for this task. Since the initial layer of this model expects an image of 3 channels, first layer was modified and its [weights were manually copied](https://github.com/harshraj22/ultramnist/blob/32b4d8e5f655454da82f59d2f7864c69b298ff56/models/mobilenetv3.py#L239) from the existing pretrained model.
+
+## Training Details:
+
+For pretraining task, `AdamW` optimizer was used with `ReduceLROnPlateau` Learning rate schedular. The input images were normalized with `mean = (0.1307,), std = (0.3081,)`. 80% of the dataset was used for training, and 20% for validation.

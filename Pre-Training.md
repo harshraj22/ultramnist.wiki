@@ -12,3 +12,5 @@ For this task, I considered the following pre-training strategy:
 
 For pre-training task, each image can be though of being passed sequentially through the model. The [mean of outputs of the logits](
 https://github.com/harshraj22/ultramnist/blob/32b4d8e5f655454da82f59d2f7864c69b298ff56/pretrain/self_supervised.py#L124) for each image is taken for a data point. Finally, softmax is taken to get the model's prediction for the given data point.
+
+<img width="989" alt="image" src="https://user-images.githubusercontent.com/46635452/163427464-80edac96-e755-45a3-9419-055841cee4ef.png">

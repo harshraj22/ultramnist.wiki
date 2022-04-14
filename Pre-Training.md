@@ -26,3 +26,10 @@ Since there is a trade off in resizing the image (if image is resized too much, 
 ## Training Details:
 
 For pretraining task, `AdamW` optimizer was used with `ReduceLROnPlateau` Learning rate schedular. The input images were normalized with `mean = (0.1307,), std = (0.3081,)`. 80% of the dataset was used for training, and 20% for validation.
+
+Popular checks like 
+1. Overfits one batch
+2. All weights are getting changed
+3. Didn't forget to call `optimizer.zero_grad( )`, `model.eval( )`
+4. No Mixing of training and testing data
+were done to ensure there is no bug in implementation.

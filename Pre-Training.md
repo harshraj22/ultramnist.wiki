@@ -9,3 +9,6 @@ For this task, I considered the following pre-training strategy:
 - Each data point can have *either of* the 2 below labels:
   1. All 4 images have been flipped 
   2. All 4 images have been rotated by either of [-90, 0, 90] degrees
+
+For pre-training task, each image can be though of being passed sequentially through the model. The [mean of outputs of the logits](
+https://github.com/harshraj22/ultramnist/blob/32b4d8e5f655454da82f59d2f7864c69b298ff56/pretrain/self_supervised.py#L124) for each image is taken for a data point. Finally, softmax is taken to get the model's prediction for the given data point.

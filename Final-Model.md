@@ -1,4 +1,4 @@
-After [pre-training](https://github.com/harshraj22/ultramnist/wiki), the weights for most of the layers were retained in the final model. 
+After [pre-training](https://github.com/harshraj22/ultramnist/wiki/Pre-Training), the weights for most of the layers were retained in the final model. 
 
 ## Training Details:
 

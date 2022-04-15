@@ -32,4 +32,5 @@ Popular checks like
 2. All weights are getting changed
 3. Didn't forget to call `optimizer.zero_grad( )`, `model.eval( )`
 4. No Mixing of training and testing data
+
 were done to ensure there is no bug in implementation.
